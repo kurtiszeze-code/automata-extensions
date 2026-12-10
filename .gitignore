@@ -1,0 +1,35 @@
+# Environnement Python
+.venv/
+venv/
+env/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Tests
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Packaging
+build/
+dist/
+*.egg-info/
+
+# Environnements et éditeurs
+.env
+.vscode/
+.idea/
+
+# Fichiers temporaires et rapports de récupération
+inventaire_projet.txt
+rapport_*.txt
+test_visualisation_backup.pyc
+
+# Système
+.DS_Store
+Thumbs.db
+
+analyse_bytecode.txt
